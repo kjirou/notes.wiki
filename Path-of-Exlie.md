@@ -1,4 +1,4 @@
-# Path of Exlie
+# Path of Exile
 
 ## 攻略
 
