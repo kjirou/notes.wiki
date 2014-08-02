@@ -17,3 +17,7 @@ https://twitter.com/mizchi/status/495457058833981442
 > ただ正確に言うとWINEでラップしただけなので、解像度あげると落ちます
 
 https://twitter.com/mizchi/status/495457388036493312
+
+### 自分で気付いたの
+
+- 最小化すると画面が触れなくなる
