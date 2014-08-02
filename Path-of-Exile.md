@@ -10,7 +10,7 @@
 ## Self FAQ
 
 - Q. 影をOFFにしたい
-  - タイトル画面 → Optionsボタン → Shadow Quality を Off
+  - A. Options → Shadow Quality を Off
 
 
 ## Mac 版
