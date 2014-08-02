@@ -8,7 +8,7 @@ http://wikiwiki.jp/pathofexile/
 
 [\[Mac OS X\] Unofficial PoE port v4.2 test (07/06/14)](http://www.pathofexile.com/forum/view-thread/48708)
 
-使用上の注意 from @mizchi：
+### 使用上の注意 from @mizchi
 
 > そういえばPoE非公式ですがMac版あります。自分の環境ではいまんとこ問題なくうごいてますが、影をオフにしないと動かないマップが一部がありました。
 
