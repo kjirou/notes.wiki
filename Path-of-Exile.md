@@ -4,9 +4,18 @@
 
 http://wikiwiki.jp/pathofexile/
 
+
 ## Mac 版
 
 [\[Mac OS X\] Unofficial PoE port v4.2 test (07/06/14)](http://www.pathofexile.com/forum/view-thread/48708)
+
+
+Todo：
+
+- [ ] チャットを閉じたい
+- [ ] (I) や (O) など、ショートカットキーが反応しない、Tab は動く
+- [ ] 攻撃をキーでやりたい
+
 
 ### 使用上の注意 from @mizchi
 
