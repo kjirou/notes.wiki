@@ -5,6 +5,12 @@
 http://wikiwiki.jp/pathofexile/
 
 
+## Self FAQ
+
+- Q. 影をOFFにしたい
+  - タイトル画面 → Optionsボタン → Shadow Quality を Off
+
+
 ## Mac 版
 
 [\[Mac OS X\] Unofficial PoE port v4.2 test (07/06/14)](http://www.pathofexile.com/forum/view-thread/48708)
@@ -13,7 +19,6 @@ http://wikiwiki.jp/pathofexile/
 Todo：
 
 - [ ] 死体の下のアイテムを見逃したくない
-- [ ] 影をOFFにしたい
 - [ ] ゲームを終了したい
 - [ ] チャットを閉じたい
 - [ ] I や O など、ショートカットキーが反応しない、Tab は動く
