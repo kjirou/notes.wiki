@@ -1,8 +1,10 @@
 # Path of Exile
 
-## 攻略
+## 参考リンク
 
-http://wikiwiki.jp/pathofexile/
+攻略Wiki: http://wikiwiki.jp/pathofexile/
+
+オプション設定例: http://blog.livedoor.jp/godpalace/archives/50520039.html
 
 
 ## Self FAQ
