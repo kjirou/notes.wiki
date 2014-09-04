@@ -1,2 +1,2 @@
 - [[Path of Exile|Path-of-Exile]]
-- [[idobataへリポジトリのアクティビティを流す]]
+- [[idobata へリポジトリのアクティビティを流す]]
