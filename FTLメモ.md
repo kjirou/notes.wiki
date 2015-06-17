@@ -1,0 +1,1 @@
+[Faster Than Light (FTL)](http://store.steampowered.com/app/212680/) の攻略メモ
