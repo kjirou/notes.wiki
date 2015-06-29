@@ -3,6 +3,7 @@
 - [[新世界樹2検証メモ|新世界樹2検証メモ]]
 - [[艦これメモ]]
 - [[FTLメモ]]
+- [[Elonaメモ]]
 
 ## 積みゲー
 - The Battle for Wesnoth: http://www.wesnoth.org/
