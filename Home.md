@@ -4,6 +4,7 @@
 - [[艦これメモ]]
 - [[FTLメモ]]
 - [[Elonaメモ]]
+- [[Factorioメモ]]
 
 ## 積みゲー
 - The Battle for Wesnoth: http://www.wesnoth.org/
