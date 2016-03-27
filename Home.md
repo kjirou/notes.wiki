@@ -5,7 +5,7 @@
 - [[FTLメモ]]
 - [[Elonaメモ]]
 - [[Factorioメモ]]
-- [[Dark Soul 3メモ]]
+- [[Dark Souls 3メモ]]
 
 ## 積みゲー
 - The Battle for Wesnoth: http://www.wesnoth.org/
