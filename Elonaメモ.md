@@ -1,8 +1,8 @@
 ## はじめに
 - ヴァリアントを明示指定する必要がある場合は、以下のように記す
-  - `Vanilla` = Elona v1.22
-  - `Omake` = Elona omake v2015/06/20
-  - `Overhaul` = Elona omake overhaul v2016/04/17
+  - `vanilla` = Elona v1.22
+  - `omake` = Elona omake v2015/06/20
+  - `overhaul` = Elona omake overhaul v2016/04/17
 
 
 ## モンスターの遺伝子合成
