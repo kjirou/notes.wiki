@@ -4,6 +4,7 @@
   - `vanilla` = Elona v1.22
   - `omake` = Elona omake v2015/06/20
   - `overhaul` = Elona omake overhaul v2016/04/17
+  - `oomex` = `Elona 1.22 / omake20150620 / omake_overhaul20160417 / omake_overhaul_modify20160502βfix`
 
 
 ## モンスターの遺伝子合成
