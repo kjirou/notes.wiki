@@ -177,30 +177,30 @@ PC交渉が 100 Lv 時、NPC店が装備品に対して提示する売却価格�
 <details>
   <summary>ブラウザのConsoleで数値試算</summary>
   ```
-> estimateBestNPCSalePrice = (pcLv, vendorLv) => { return (12000 + vendorLv * 100) / (((16 + vendorLv * 2 / 15) / 3) / ((10 + pcLv / 2) / 20)); }
-> estimateBestNPCSalePrice(60, 100)
+  > estimateBestNPCSalePrice = (pcLv, vendorLv) => { return (12000 + vendorLv * 100) / (((16 + vendorLv * 2 / 15) / 3) / ((10 + pcLv / 2) / 20)); }
+  > estimateBestNPCSalePrice(60, 100)
   4500
-> PC_LEVELS = [0, 40, 80]
-> VENDOR_LEVELS = [0, 40, 80, 120, 160, 200]
-> PC_LEVELS.map(pLv => VENDOR_LEVELS.map(vLv => `PC交渉Lv=${ pLv } / 店番交渉Lv=${ vLv } => ${ Math.round(estimateBestNPCSalePrice(pLv, vLv)) } gp`).join('\n')).join('\n')
-"PC交渉Lv=0 / 店番交渉Lv=0 => 1125 gp
-PC交渉Lv=0 / 店番交渉Lv=40 => 1125 gp
-PC交渉Lv=0 / 店番交渉Lv=80 => 1125 gp
-PC交渉Lv=0 / 店番交渉Lv=120 => 1125 gp
-PC交渉Lv=0 / 店番交渉Lv=160 => 1125 gp
-PC交渉Lv=0 / 店番交渉Lv=200 => 1125 gp
-PC交渉Lv=40 / 店番交渉Lv=0 => 3375 gp
-PC交渉Lv=40 / 店番交渉Lv=40 => 3375 gp
-PC交渉Lv=40 / 店番交渉Lv=80 => 3375 gp
-PC交渉Lv=40 / 店番交渉Lv=120 => 3375 gp
-PC交渉Lv=40 / 店番交渉Lv=160 => 3375 gp
-PC交渉Lv=40 / 店番交渉Lv=200 => 3375 gp
-PC交渉Lv=80 / 店番交渉Lv=0 => 5625 gp
-PC交渉Lv=80 / 店番交渉Lv=40 => 5625 gp
-PC交渉Lv=80 / 店番交渉Lv=80 => 5625 gp
-PC交渉Lv=80 / 店番交渉Lv=120 => 5625 gp
-PC交渉Lv=80 / 店番交渉Lv=160 => 5625 gp
-PC交渉Lv=80 / 店番交渉Lv=200 => 5625 gp"
+  > PC_LEVELS = [0, 40, 80]
+  > VENDOR_LEVELS = [0, 40, 80, 120, 160, 200]
+  > PC_LEVELS.map(pLv => VENDOR_LEVELS.map(vLv => `PC交渉Lv=${ pLv } / 店番交渉Lv=${ vLv } => ${ Math.round(estimateBestNPCSalePrice(pLv, vLv)) } gp`).join('\n')).join('\n')
+  "PC交渉Lv=0 / 店番交渉Lv=0 => 1125 gp
+  PC交渉Lv=0 / 店番交渉Lv=40 => 1125 gp
+  PC交渉Lv=0 / 店番交渉Lv=80 => 1125 gp
+  PC交渉Lv=0 / 店番交渉Lv=120 => 1125 gp
+  PC交渉Lv=0 / 店番交渉Lv=160 => 1125 gp
+  PC交渉Lv=0 / 店番交渉Lv=200 => 1125 gp
+  PC交渉Lv=40 / 店番交渉Lv=0 => 3375 gp
+  PC交渉Lv=40 / 店番交渉Lv=40 => 3375 gp
+  PC交渉Lv=40 / 店番交渉Lv=80 => 3375 gp
+  PC交渉Lv=40 / 店番交渉Lv=120 => 3375 gp
+  PC交渉Lv=40 / 店番交渉Lv=160 => 3375 gp
+  PC交渉Lv=40 / 店番交渉Lv=200 => 3375 gp
+  PC交渉Lv=80 / 店番交渉Lv=0 => 5625 gp
+  PC交渉Lv=80 / 店番交渉Lv=40 => 5625 gp
+  PC交渉Lv=80 / 店番交渉Lv=80 => 5625 gp
+  PC交渉Lv=80 / 店番交渉Lv=120 => 5625 gp
+  PC交渉Lv=80 / 店番交渉Lv=160 => 5625 gp
+  PC交渉Lv=80 / 店番交渉Lv=200 => 5625 gp"
   ```
 </details>
 
