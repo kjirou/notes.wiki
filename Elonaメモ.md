@@ -177,7 +177,6 @@ PC交渉が 100 Lv 時、NPC店が装備品に対して提示する売却価格�
 以下、JS による試算)
 
 <details>
-
 ```
 > estimateBestNPCSalePrice = (pcLv, vendorLv) => { return (12000 + vendorLv * 100) / (((16 + vendorLv * 2 / 15) / 3) / ((10 + pcLv / 2) / 20)); }
 > estimateBestNPCSalePrice(60, 100)
@@ -246,7 +245,6 @@ PC交渉Lv=100 / 店番交渉Lv=160 => 6750 gp
 PC交渉Lv=100 / 店番交渉Lv=180 => 6750 gp
 PC交渉Lv=100 / 店番交渉Lv=200 => 6750 gp"
 ```
-
 </details>
 
 あれ・・・なんでこれ店番交渉に対しては一定なんだろ？　と思ったら、
