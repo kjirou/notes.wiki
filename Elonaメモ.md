@@ -174,22 +174,17 @@ PC交渉が 100 Lv 時、NPC店が装備品に対して提示する売却価格�
     - `{装備品売却価格率のNPC売りに対する店売り比率} = ((16 + 200 / 15) / 3) / ((10 + 60 * 0.5) / 20) = (約 4.88 倍)`
     - `{店売り上限売却価格に必要なNPC売却価格(gp)} = (12000 + 100 * 100) / {装備品売却価格率のNPC売りに対する店売り比率} = 4500`
 
-Chrome Console 実行用)
-```
-> estimateBestNPCSalePrice = (pcLv, vendorLv) => { return (12000 + vendorLv * 100) / (((16 + vendorLv * 2 / 15) / 3) / ((10 + pcLv / 2) / 20)); }
-> estimateBestNPCSalePrice(60, 100)
-4500
-```
-
-```
-> PC_LEVELS = [0, 20, 40, 60, 80, 100];
-> VENDOR_LEVELS = [0, 20, 40, 60, 80, 120, 140, 160, 180, 200]
-> PC_LEVELS.map(pLv => VENDOR_LEVELS.map(vLv => `PC交渉Lv=${ pLv } / 店番交渉Lv=${ vLv } => ${ Math.round(estimateBestNPCSalePrice(pLv, vLv)) } gp`).join('\n')).join('\n')
-```
+以下、JS による試算)
 
 <details>
 
 ```
+> estimateBestNPCSalePrice = (pcLv, vendorLv) => { return (12000 + vendorLv * 100) / (((16 + vendorLv * 2 / 15) / 3) / ((10 + pcLv / 2) / 20)); }
+> estimateBestNPCSalePrice(60, 100)
+4500
+> PC_LEVELS = [0, 20, 40, 60, 80, 100];
+> VENDOR_LEVELS = [0, 20, 40, 60, 80, 120, 140, 160, 180, 200]
+> PC_LEVELS.map(pLv => VENDOR_LEVELS.map(vLv => `PC交渉Lv=${ pLv } / 店番交渉Lv=${ vLv } => ${ Math.round(estimateBestNPCSalePrice(pLv, vLv)) } gp`).join('\n')).join('\n')
 "PC交渉Lv=0 / 店番交渉Lv=0 => 1125 gp
 PC交渉Lv=0 / 店番交渉Lv=20 => 1125 gp
 PC交渉Lv=0 / 店番交渉Lv=40 => 1125 gp
