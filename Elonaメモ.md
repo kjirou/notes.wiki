@@ -161,6 +161,72 @@ Chrome Console 実行用)
 4500
 ```
 
+```
+> PC_LEVELS = [0, 20, 40, 60, 80, 100];
+> VENDOR_LEVELS = [0, 20, 40, 60, 80, 120, 140, 160, 180, 200]
+> PC_LEVELS.map(pLv => VENDOR_LEVELS.map(vLv => `PC交渉Lv=${ pLv } / 店番交渉Lv=${ vLv } => ${ Math.round(estimateBestNPCSalePrice(pLv, vLv)) } gp`).join('\n')).join('\n')
+"PC交渉Lv=0 / 店番交渉Lv=0 => 1125 gp
+PC交渉Lv=0 / 店番交渉Lv=20 => 1125 gp
+PC交渉Lv=0 / 店番交渉Lv=40 => 1125 gp
+PC交渉Lv=0 / 店番交渉Lv=60 => 1125 gp
+PC交渉Lv=0 / 店番交渉Lv=80 => 1125 gp
+PC交渉Lv=0 / 店番交渉Lv=120 => 1125 gp
+PC交渉Lv=0 / 店番交渉Lv=140 => 1125 gp
+PC交渉Lv=0 / 店番交渉Lv=160 => 1125 gp
+PC交渉Lv=0 / 店番交渉Lv=180 => 1125 gp
+PC交渉Lv=0 / 店番交渉Lv=200 => 1125 gp
+PC交渉Lv=20 / 店番交渉Lv=0 => 2250 gp
+PC交渉Lv=20 / 店番交渉Lv=20 => 2250 gp
+PC交渉Lv=20 / 店番交渉Lv=40 => 2250 gp
+PC交渉Lv=20 / 店番交渉Lv=60 => 2250 gp
+PC交渉Lv=20 / 店番交渉Lv=80 => 2250 gp
+PC交渉Lv=20 / 店番交渉Lv=120 => 2250 gp
+PC交渉Lv=20 / 店番交渉Lv=140 => 2250 gp
+PC交渉Lv=20 / 店番交渉Lv=160 => 2250 gp
+PC交渉Lv=20 / 店番交渉Lv=180 => 2250 gp
+PC交渉Lv=20 / 店番交渉Lv=200 => 2250 gp
+PC交渉Lv=40 / 店番交渉Lv=0 => 3375 gp
+PC交渉Lv=40 / 店番交渉Lv=20 => 3375 gp
+PC交渉Lv=40 / 店番交渉Lv=40 => 3375 gp
+PC交渉Lv=40 / 店番交渉Lv=60 => 3375 gp
+PC交渉Lv=40 / 店番交渉Lv=80 => 3375 gp
+PC交渉Lv=40 / 店番交渉Lv=120 => 3375 gp
+PC交渉Lv=40 / 店番交渉Lv=140 => 3375 gp
+PC交渉Lv=40 / 店番交渉Lv=160 => 3375 gp
+PC交渉Lv=40 / 店番交渉Lv=180 => 3375 gp
+PC交渉Lv=40 / 店番交渉Lv=200 => 3375 gp
+PC交渉Lv=60 / 店番交渉Lv=0 => 4500 gp
+PC交渉Lv=60 / 店番交渉Lv=20 => 4500 gp
+PC交渉Lv=60 / 店番交渉Lv=40 => 4500 gp
+PC交渉Lv=60 / 店番交渉Lv=60 => 4500 gp
+PC交渉Lv=60 / 店番交渉Lv=80 => 4500 gp
+PC交渉Lv=60 / 店番交渉Lv=120 => 4500 gp
+PC交渉Lv=60 / 店番交渉Lv=140 => 4500 gp
+PC交渉Lv=60 / 店番交渉Lv=160 => 4500 gp
+PC交渉Lv=60 / 店番交渉Lv=180 => 4500 gp
+PC交渉Lv=60 / 店番交渉Lv=200 => 4500 gp
+PC交渉Lv=80 / 店番交渉Lv=0 => 5625 gp
+PC交渉Lv=80 / 店番交渉Lv=20 => 5625 gp
+PC交渉Lv=80 / 店番交渉Lv=40 => 5625 gp
+PC交渉Lv=80 / 店番交渉Lv=60 => 5625 gp
+PC交渉Lv=80 / 店番交渉Lv=80 => 5625 gp
+PC交渉Lv=80 / 店番交渉Lv=120 => 5625 gp
+PC交渉Lv=80 / 店番交渉Lv=140 => 5625 gp
+PC交渉Lv=80 / 店番交渉Lv=160 => 5625 gp
+PC交渉Lv=80 / 店番交渉Lv=180 => 5625 gp
+PC交渉Lv=80 / 店番交渉Lv=200 => 5625 gp
+PC交渉Lv=100 / 店番交渉Lv=0 => 6750 gp
+PC交渉Lv=100 / 店番交渉Lv=20 => 6750 gp
+PC交渉Lv=100 / 店番交渉Lv=40 => 6750 gp
+PC交渉Lv=100 / 店番交渉Lv=60 => 6750 gp
+PC交渉Lv=100 / 店番交渉Lv=80 => 6750 gp
+PC交渉Lv=100 / 店番交渉Lv=120 => 6750 gp
+PC交渉Lv=100 / 店番交渉Lv=140 => 6750 gp
+PC交渉Lv=100 / 店番交渉Lv=160 => 6750 gp
+PC交渉Lv=100 / 店番交渉Lv=180 => 6750 gp
+PC交渉Lv=100 / 店番交渉Lv=200 => 6750 gp"
+```
+
 
 ### ダルフィの奴隷商人
 - 買える奴隷のLvは `(自Lv/2) + 5` 迄のLvらしい
