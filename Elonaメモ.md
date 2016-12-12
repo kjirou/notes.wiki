@@ -261,3 +261,14 @@ PC交渉Lv=80 / 店番交渉Lv=200 => 5625 gp"
 - 主要能力値は潜在が上げ放題なのでさほど問題にならない。生命力・マナ・速度も 200 程度までなら通常プレイでも困難ではない
   - 100 から 200 までにおそらくは饅頭 10 個程度で足りる（なお、だから饅頭は 生命力/マナ/速度 専用にすべき）
 - その範囲なら差は無いので、そうなると 行動・能力・耐性・装備部位・取得可フィート数・異常に高い速度 が選択肢になる
+
+
+## 参考リンク
+- [冒険者の休息所 ～Wiki for Elona～](http://elona.wikiwiki.jp/)
+- [Elonaヴァリアントまとめ Wiki - omake](http://wikiwiki.jp/elonaval/?omake)
+  - README とは別
+- [Elonaヴァリアントまとめ Wiki - overhaul](http://wikiwiki.jp/elonaval/?overhaul)
+  - README とは別
+- [omake_overhaul_modifyについて](http://zeffi.web.fc2.com/oom_readme.html)
+- [お散歩日和](http://zeffi.jugem.jp/)
+  - oomEx 作者さんのブログ。overhaul の解析情報も
