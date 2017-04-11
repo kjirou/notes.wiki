@@ -6,6 +6,7 @@
 - [[Elonaメモ]]
 - [[Factorioメモ]]
 - [[Dark Souls 3メモ]]
+- [[Tales of Maj'Eyalメモ]]
 
 ## 積みゲー
 - The Battle for Wesnoth: http://www.wesnoth.org/
