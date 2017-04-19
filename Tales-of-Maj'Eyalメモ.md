@@ -60,14 +60,21 @@ https://te4.org/wiki/Speed
 
 ターン毎の攻撃回数 = 速度 x 武器速度 x 攻撃速度
 
-All percentages should be multiplied by 100. So as an example:
+> All percentages should be multiplied by 100. So as an example:
+> 
+> Global Speed = 200%
+> Weapon Speed = 143%
+> Attack Speed = 90%
+> We then get: Hits Per Turn = 2.00 x 1.43 x 0.9 = 2.57 Hits Per Turn
 
-Global Speed = 200%
-Weapon Speed = 143%
-Attack Speed = 90%
-We then get: Hits Per Turn = 2.00 x 1.43 x 0.9 = 2.57 Hits Per Turn
+全てのパーセント値は 100 で乗算されています。だからこの例は:
 
-However, I find it helpful to think using 1000 energy, so I'll stick with this in the calculations below. Weapon speed and Attack speed both affect Energy per Hit (EPH). We will look at these first.
+このような結果になります: ターン毎の攻撃回数 = 2.00 x 1.43 x 0.9 = 2.57 ターン毎の攻撃回数
+
+> However, I find it helpful to think using 1000 energy, so I'll stick with this in the calculations below. Weapon speed and Attack speed both affect Energy per Hit (EPH). We will look at these first.
+
+しかしながら、私は 1000 エナジーを使うことが考えの助けになると思います、（後は訳せなかった）。
+
 
 
 
