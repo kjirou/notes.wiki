@@ -75,7 +75,25 @@ https://te4.org/wiki/Speed
 
 しかしながら、私は 1000 エナジーを使うことが考えの助けになると思います、（後は訳せなかった）。
 
+----
 
+> Weapon Speed
+
+武器速度
+
+> Weapon speed is listed on the weapon as 100% for regular melee weapons, and 125% for bows. Anything above 100% is "faster" and anything below 100% is "slower". Note this is a change from older versions!
+
+武器速度は標準的な近接武器には 100% が設定されています、また弓は 125% です。100% より高ければ "faster" そして 100% より低ければ "slower" です。注意として、この点は古いバージョンから変更されています。
+
+(訳者注: "faster" と "slower" というのは、どこかに書いてあるもの？)
+
+> This percentage is divided by the energy per hit (EPH). Thus a bow at 125% weapon speed costs 1000 EPH / 1.25 = 800 EPH.
+
+Example 1: Regular bow/sling at 125% weapon speed. 1000 EPT / 800 EPH = 1.25 HPT.
+
+Example 2: Quick weapon at 111% weapon speed. 1000 EPT / 900 EPH = 1.11 HPT
+
+Therefore, if all other speeds are 100%, your weapon speed translates directly into hits per turn - just divide by 100. When combining weapon speed and attack speed, use weapon speed as a multiplier. The multiplier is 1 / (weapon speed x 100). For example, with a bow at 125% speed, your multiplier will be: 1 / (125% x 100) = 1 / 1.25 = 0.8. The multiplier will be demonstrated in the section combining weapon and attack speed.
 
 
 ## Tips
