@@ -88,10 +88,12 @@ https://te4.org/wiki/Speed
 (訳者注: "faster" と "slower" というのは、どこかに書いてあるもの？)
 
 > This percentage is divided by the energy per hit (EPH). Thus a bow at 125% weapon speed costs 1000 EPH / 1.25 = 800 EPH.
+>
+> Example 1: Regular bow/sling at 125% weapon speed. 1000 EPT / 800 EPH = 1.25 HPT.
+>
+> Example 2: Quick weapon at 111% weapon speed. 1000 EPT / 900 EPH = 1.11 HPT
 
-Example 1: Regular bow/sling at 125% weapon speed. 1000 EPT / 800 EPH = 1.25 HPT.
 
-Example 2: Quick weapon at 111% weapon speed. 1000 EPT / 900 EPH = 1.11 HPT
 
 Therefore, if all other speeds are 100%, your weapon speed translates directly into hits per turn - just divide by 100. When combining weapon speed and attack speed, use weapon speed as a multiplier. The multiplier is 1 / (weapon speed x 100). For example, with a bow at 125% speed, your multiplier will be: 1 / (125% x 100) = 1 / 1.25 = 0.8. The multiplier will be demonstrated in the section combining weapon and attack speed.
 
