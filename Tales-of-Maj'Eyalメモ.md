@@ -38,13 +38,15 @@ https://te4.org/wiki/Speed
 
 > Hits Per Turn
 
-ターン毎の攻撃回数(Hits Per Turn)
+ターン毎の攻撃回数(英:Hits Per Turn)
 
 > Three variables affect your speed in combat and together they combine to give your number of hits per turn (HPT). The variables are Global Speed, Attack Speed, and Weapon Speed.
 
-3 つの変数が戦闘での速度に影響します、それらは組み合わされあなたのターン毎の攻撃回数(hits per turn, HPT)になります。その変数群は、[速度(Global Speed)]()、[攻撃速度(Attack Speed)]()、[武器攻撃速度(Weapon Speed)]()です。
+3 つの変数が戦闘での速度に影響します、それらは組み合わされあなたのターン毎の攻撃回数(英:hits per turn)(HPT)になります。その変数群は、[速度(英:Global Speed)]()、[攻撃速度(英:Attack Speed)]()、[武器攻撃速度(英:Weapon Speed)]()です。
 
-The game mechanics use energy to track all this. 100% global speed gives you 1000 energy points per turn (EPT), and a regular attack costs 1000 energy points per hit (EPH).
+> The game mechanics use energy to track all this. 100% global speed gives you 1000 energy points per turn (EPT), and a regular attack costs 1000 energy points per hit (EPH).
+
+このゲームの仕組みはエナジー(英:energy)が全てを経由します。100% の速度はあなたへ 1000 エナジーポイントをターン毎に与えます (energy points per turn, EPT)、そして標準的な攻撃は 1000 エナジーポイントを攻撃毎に消費します(energy points per hit, EPH)。
 
 So for a normal character at 100% global speed, with regular 100% attack speed, and with a regular weapon at 100% weapon speed, you simply get exactly 1 hit per turn (1000 EPT / 1000 EPH = 1.00 HPT).
 
