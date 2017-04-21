@@ -101,6 +101,8 @@ https://te4.org/wiki/Speed
 
 > Therefore, if all other speeds are 100%, your weapon speed translates directly into hits per turn - just divide by 100. When combining weapon speed and attack speed, use weapon speed as a multiplier. The multiplier is 1 / (weapon speed x 100). For example, with a bow at 125% speed, your multiplier will be: 1 / (125% x 100) = 1 / 1.25 = 0.8. The multiplier will be demonstrated in the section combining weapon and attack speed.
 
+それゆえに、もし他者の速度が 100% とするなら、あなたの攻撃速度は 100 で割ることで直接にターン毎の攻撃回数へ変換できます。その時、武器速度と攻撃速度を結合するときは、掛け算になります。その掛け算とは 1 / (武器速度 x 100) です。例えば、
+
 
 ## Tips
 - 現在の階数
