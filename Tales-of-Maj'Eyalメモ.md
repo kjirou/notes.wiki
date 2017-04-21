@@ -85,7 +85,7 @@ https://te4.org/wiki/Speed
 
 武器速度は標準的な近接武器には 100% が設定されています、また弓は 125% です。100% より高ければ "faster" そして 100% より低ければ "slower" です。注意として、この点は古いバージョンから変更されています。
 
-(訳者注: "faster" と "slower" というのは、どこかに書いてあるもの？)
+(訳者疑問: "faster" と "slower" というのは、どこに記述してある？)
 
 > This percentage is divided by the energy per hit (EPH). Thus a bow at 125% weapon speed costs 1000 EPH / 1.25 = 800 EPH.
 >
