@@ -93,9 +93,13 @@ https://te4.org/wiki/Speed
 >
 > Example 2: Quick weapon at 111% weapon speed. 1000 EPT / 900 EPH = 1.11 HPT
 
-このパーセント値は攻撃毎のエナジー(EPH)で割られて算出されます。つまり、125%の攻撃速度である弓は  
+このパーセント値は 1000 エナジーを攻撃毎のエナジー(EPH)で割ることで算出されます。つまり、125% の攻撃速度である弓は 1000 EPH / 1.25 = 800 EPH の消費です。（訳者注: "1000 EPH" は "1000 EPT" ではないか）
 
-Therefore, if all other speeds are 100%, your weapon speed translates directly into hits per turn - just divide by 100. When combining weapon speed and attack speed, use weapon speed as a multiplier. The multiplier is 1 / (weapon speed x 100). For example, with a bow at 125% speed, your multiplier will be: 1 / (125% x 100) = 1 / 1.25 = 0.8. The multiplier will be demonstrated in the section combining weapon and attack speed.
+例1: 標準的な 弓/スリングは 125% の攻撃速度です。1000 EPT / 800 EPT = 1.25 HPT。
+
+例2: 早い武器は 111% の攻撃速度です。1000 EPT / 900 EPH = 1.11 HPT。
+
+> Therefore, if all other speeds are 100%, your weapon speed translates directly into hits per turn - just divide by 100. When combining weapon speed and attack speed, use weapon speed as a multiplier. The multiplier is 1 / (weapon speed x 100). For example, with a bow at 125% speed, your multiplier will be: 1 / (125% x 100) = 1 / 1.25 = 0.8. The multiplier will be demonstrated in the section combining weapon and attack speed.
 
 
 ## Tips
