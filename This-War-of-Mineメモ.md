@@ -1,4 +1,9 @@
 ## 場所 (en:[Locations](http://this-war-of-mine.wikia.com/wiki/Locations))
+### 略奪されたガソリンスタンド(en:Looted Gas Station)
+- 左入口。右出口有り。
+- 施錠x1、鉄格子x1、瓦礫x1
+  - 鉄格子の先に施錠があるので、ノコギリが無いなら両方不要
+
 ### 空港 (en:Airport)
 - 左入口。右出口有り。
 - 左建物・中央飛行機・右建物 という構成。とても横に長い。
