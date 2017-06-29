@@ -1,6 +1,11 @@
+特に記述がない場合のバージョンは `0.17.1557`
+
 ## XML スキーマ
 ### Defs/Races_Animal_Pet.xml
 #### Defs/PawnKindDef/lifeStages/li/bodyGraphicData/shadowData
+- `<volume>(a, b, c)</volume>`
+  - 引数 `a`, `b`, `c` それぞれおそらく `0.0-1.0` を設定する
+  - `a` が影の始点となる矩形の横の長さ、`b` が影の濃さ、`c` が影の始点となる矩形の縦の長さ
 
 ## Tips
 ### 開発者モードで Tool の解除をする方法には？
