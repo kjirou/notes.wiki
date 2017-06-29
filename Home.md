@@ -8,6 +8,7 @@
 - [[Dark Souls 3メモ]]
 - [[Tales of Maj'Eyalメモ]]
 - [[This War of Mineメモ]]
+- [[RimWorldメモ]]
 
 ## 積みゲー
 - The Battle for Wesnoth: http://www.wesnoth.org/
