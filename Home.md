@@ -14,5 +14,4 @@
 - The Battle for Wesnoth: http://www.wesnoth.org/
 
 ## その他
-- [[idobata へリポジトリのアクティビティを流す]]
 - [[VBAで標準モジュールを読み込んで実行する]]
