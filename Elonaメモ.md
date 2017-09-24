@@ -267,7 +267,8 @@ PC交渉Lv=80 / 店番交渉Lv=200 => 5625 gp"
 各所に情報が散在しているので、参考先をまとめる。
 
 - `readme_oo.html` が基本
-- わかりにくい効果の解析は [お散歩日和](http://zeffi.jugem.jp/)
+- [omake_overhaulのフィート　その1](http://zeffi.jugem.jp/?eid=1036)
+- [omake_overhaulのフィート　その2](http://zeffi.jugem.jp/?eid=1037)
 - その他個別メモ
   - 食いしばり = 効果発生時にエフェクトが出ないのでわかりにくい
 
