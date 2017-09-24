@@ -262,6 +262,15 @@ PC交渉Lv=80 / 店番交渉Lv=200 => 5625 gp"
   - 100 から 200 までにおそらくは饅頭 10 個程度で足りる（なお、だから饅頭は 生命力/マナ/速度 専用にすべき）
 - その範囲なら差は無いので、そうなると 行動・能力・耐性・装備部位・取得可フィート数・異常に高い速度 が選択肢になる
 
+### `overhaul` `oomex` フィートの効果の参考先と効果メモ
+
+各所に情報が散在しているので、参考先をまとめる。
+
+- `readme_oo.html` が基本
+- わかりにくい効果の解析は [お散歩日和](http://zeffi.jugem.jp/)
+- その他個別メモ
+  - 食いしばり = 効果発生時にエフェクトが出ないのでわかりにくい
+
 
 ## 参考リンク
 - [冒険者の休息所 ～Wiki for Elona～](http://elona.wikiwiki.jp/)
@@ -272,3 +281,5 @@ PC交渉Lv=80 / 店番交渉Lv=200 => 5625 gp"
 - [omake_overhaul_modifyについて](http://zeffi.web.fc2.com/oom_readme.html)
 - [お散歩日和](http://zeffi.jugem.jp/)
   - oomEx 作者さんのブログ。overhaul の解析情報も
+- https://twitter.com/omake_overhaul
+  - overhaul 開発者の開発用ツイッター
