@@ -12,6 +12,9 @@
 <details>
 
 ```
+# - Character encoding needs to be described in Shift_JIS
+# - save/sav_{キャラ名} 直下に配置する
+
 #
 # 想定外の挙動の修正
 #
