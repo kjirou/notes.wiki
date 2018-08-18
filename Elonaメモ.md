@@ -448,7 +448,8 @@ PC交渉Lv=80 / 店番交渉Lv=200 => 5625 gp"
 - [Elonaヴァリアントまとめ Wiki - overhaul](http://wikiwiki.jp/elonaval/?overhaul)
   - README とは別
 - [omake_overhaul_modifyについて](http://zeffi.web.fc2.com/oom_readme.html)
-- [お散歩日和](http://zeffi.jugem.jp/)
+- ~~[お散歩日和](http://zeffi.jugem.jp/)~~
   - oomEx 作者さんのブログ。overhaul の解析情報も
+  - [とりあえずかっこかり](http://zeffi.blog.fc2.com/) に移転した。oomEx は更新停止。
 - https://twitter.com/omake_overhaul
   - overhaul 開発者の開発用ツイッター
