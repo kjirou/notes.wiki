@@ -442,7 +442,7 @@ PC交渉Lv=80 / 店番交渉Lv=200 => 5625 gp"
 
 
 ## 参考リンク
-- [冒険者の休息所 ～Wiki for Elona～](http://elona.wikiwiki.jp/)
+- [冒険者の休息所 ～Wiki for Elona～](https://wikiwiki.jp/elona/)
 - [Elonaヴァリアントまとめ Wiki - omake](http://wikiwiki.jp/elonaval/?omake)
   - README とは別
 - [Elonaヴァリアントまとめ Wiki - overhaul](http://wikiwiki.jp/elonaval/?overhaul)
